@@ -1,0 +1,17 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+mumble.json
+
+# Runtime data
+user_ids.json
+discord.log
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
