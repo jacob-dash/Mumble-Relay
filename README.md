@@ -95,7 +95,7 @@ Starting and stopping the bridge, and the list, current-channel and user-count c
 ### Install
 
 ```sh
-git clone https://github.com/ru-dash/Mumble-Relay.git
+git clone https://github.com/jacob-dash/Mumble-Relay.git
 cd Mumble-Relay
 pip install "discord.py[voice]" pymumble cryptography python-dotenv
 ```
